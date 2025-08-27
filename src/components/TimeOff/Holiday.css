@@ -1,0 +1,125 @@
+.holiday-container {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  background-color: #f5f3f7;
+  min-height: 100vh;
+}
+
+.holiday-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.entries-dropdown select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: none;
+  background-color: #7c3aed;
+  color: white;
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+.entries-dropdown span {
+  color: #555;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-box input {
+  padding: 6px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-holiday-btn {
+    width: 150px;
+    margin-top: -40px;
+  background-color: #a855f7;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.holiday-table-wrapper {
+  overflow-x: auto;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 0px 5px rgba(0, 0, 0, 0.05);
+}
+
+.holiday-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.holiday-table th {
+  text-align: left;
+  padding: 10px;
+  color: #7c3aed;
+  font-weight: bold;
+  font-size: 14px;
+  border-bottom: 2px solid #eee;
+}
+
+.holiday-table td {
+  padding: 10px;
+  font-size: 14px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+}
+
+.action-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  margin-right: 5px;
+  font-size: 16px;
+}
+
+.edit-btn {
+  color: #4f46e5;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+.entry-info {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  background-color: #e9d5ff;
+  color: #6b21a8;
+  cursor: pointer;
+}
+
+.pagination .active {
+  background-color: #9333ea;
+  color: white;
+}

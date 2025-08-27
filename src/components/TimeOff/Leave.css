@@ -1,0 +1,172 @@
+.leave-container {
+  padding: 20px;
+  background-color: #f7f6fb;
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+}
+
+.leave-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+}
+
+.entries-dropdown {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.entries-dropdown select {
+  padding: 4px 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background: #fff;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.search-box input {
+    margin-right: 10px;
+  padding: 5px 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.add-leave-btn {
+    margin-top: -50px;
+    width: 150px;
+  padding: 8px 16px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.leave-table-wrapper {
+  background-color: white;
+  border-radius: 10px;
+  overflow-x: auto;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.04);
+}
+
+.leave-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.leave-table th,
+.leave-table td {
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 14px;
+}
+
+.leave-table th {
+  color: #7c3aed;
+  background-color: #f4f4f9;
+}
+
+.leave-table tr {
+  border-top: 1px solid #eee;
+}
+
+.name-avatar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.avatar {
+  background-color: #f87171;
+  color: white;
+  font-weight: bold;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.remarks {
+  color: #7c3aed;
+  cursor: pointer;
+}
+
+.status-badge {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 9999px;
+  display: inline-block;
+  color: white;
+}
+
+.status-badge.approved {
+  background-color: #059669;
+}
+
+.action-buttons button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  margin-right: 8px;
+}
+
+.edit-btn {
+  color: #555;
+}
+
+.edit-btn:hover {
+  color: #3b82f6;
+}
+
+.delete-btn {
+  color: #ef4444;
+}
+
+.delete-btn:hover {
+  color: #dc2626;
+}
+
+.entry-info {
+  padding: 12px;
+  font-size: 13px;
+  color: #333;
+}
+
+.pagination {
+  margin-top: 20px;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.pagination button {
+  padding: 6px 10px;
+  background-color: #ede9fe;
+  border: none;
+  border-radius: 4px;
+  color: #4c1d95;
+  cursor: pointer;
+}
+
+.pagination button.active {
+  background-color: #7c3aed;
+  color: white;
+}
+
+
+.entry-info {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #333;
+  text-align: left;
+}

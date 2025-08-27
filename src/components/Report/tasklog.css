@@ -1,0 +1,104 @@
+.tasklog-container {
+  padding: 20px;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f6f2fa;
+}
+
+.tasklog-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.tasklog-header-inputs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.tasklog-header-inputs select,
+.tasklog-header-inputs input {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background-color: white;
+}
+
+.tasklog-header-button {
+  display: flex;
+  justify-content: flex-end;
+  flex: 1;
+}
+
+.submit-btn {
+    margin-top: -30px;
+    width: 150px;
+  background-color: #7c4dff;
+  color: white;
+  border: none;
+  padding: 8px 24px;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tasklog-table-container {
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0px 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  flex-wrap: wrap;
+}
+
+.table-header input[type="search"] {
+  padding: 6px 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.tasklog-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.tasklog-table thead {
+  background-color: #f0ebfc;
+}
+
+.tasklog-table th,
+.tasklog-table td {
+  padding: 10px;
+  text-align: left;
+}
+
+.tasklog-table th {
+  color: #7c4dff;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.avatar {
+  display: inline-block;
+  width: 28px;
+  height: 28px;
+  background-color: #ccc;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 28px;
+  font-size: 12px;
+  font-weight: bold;
+  margin-right: 6px;
+  color: white;
+}

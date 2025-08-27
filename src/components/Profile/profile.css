@@ -1,0 +1,151 @@
+.profile-container {
+  display: flex;
+  height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f3f9;
+}
+
+.sidebar {
+  width: 250px;
+  background-color: #a67df1;
+  color: rgb(28, 8, 244);
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  background-color: #1d0af3;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.upload-btn {
+  background: none;
+  border: none;
+  color: rgb(164, 158, 224);
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  width: 100%;
+}
+
+.sidebar-menu li {
+  padding: 12px 15px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.sidebar-menu li.active,
+.sidebar-menu li:hover {
+  background-color: #ae9cbd;
+}
+
+.profile-form {
+  margin-top: -20px;
+  flex: 1;
+  padding: 40px;
+  background-color: #f3f0fa;
+  overflow-y: auto;
+}
+
+.profile-form h2 {
+  color: #a967db;
+  margin-bottom: 30px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 5px;
+  flex-wrap: wrap;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 100px;
+}
+
+.form-group.full-width {
+  flex: 1;
+}
+
+.form-group label {
+  margin-bottom: 2px;
+  font-weight: 500;
+}
+
+.form-group input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.email-input {
+  position: relative;
+}
+
+.email-input .email-icon {
+  position: absolute;
+  top: 60px;
+  left: 10px;
+  font-size: 16px;
+  color: #777;
+}
+
+.email-input input {
+  padding-left: 30px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.save-btn {
+    width: 100px;
+  align-self: center;
+  padding: 12px 30px;
+  background-color: #7c3aed;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+
+
+.sidebar-menu li {
+  padding: 12px 20px;
+  cursor: pointer;
+  border-radius: 8px;
+  color: #333;
+  
+}
+
+.sidebar-menu li:hover,
+.sidebar-menu li.active {
+  background-color: #7a3cff;
+  color: #fff;
+}

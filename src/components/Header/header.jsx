@@ -2,11 +2,16 @@ import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "bootstrap/dist/js/bootstrap.bundle.min.js";
 import "./header.css";
+import { Link } from "react-router-dom";
 
 const Header = ({ activeView }) => {
   const items = [
-    "Gyanendra Tiwari", "Rehan Khan", "Shashank Shekhar Singh",
-    "Alok kumar", "Om Babu Prasad", "Amit Tiwari"
+    "Gyanendra Tiwari",
+    "Rehan Khan",
+    "Shashank Shekhar Singh",
+    "Alok kumar",
+    "Om Babu Prasad",
+    "Amit Tiwari",
   ];
 
   const notifications = [
@@ -22,6 +27,7 @@ const Header = ({ activeView }) => {
     },
   ];
 
+  // Expanded viewTitles with submenu keys included
   const viewTitles = {
     home: "Home",
     dashboard: "Dashboard",
@@ -33,22 +39,30 @@ const Header = ({ activeView }) => {
     billing: "Billing",
     notifications: "Notifications",
     timeoff: "Time Off",
-    projects: "Projects"
+    projects: "Projects",
+  
+
+    // Submenu keys added below
+    projectList: "Project List",
+    taskProcess: "Task Process",
+    member: "Member",
+    teamsSub: "Teams",
+    attendance: "Attendance",
+    timeline: "Timeline",
+    taskLog: "Task Log",
+    leave: "Leave",
+    holiday: "Holiday",
   };
 
   return (
     <header className="p-3 mb-3 border-bottom bg-white header">
       <div className="container-fluid">
         <div className="d-flex align-items-center justify-content-between">
-          
           {/* Selected view title */}
-          <h5 className="mb-0">
-            {viewTitles[activeView] || "Petals Tech"}
-          </h5>
+          <h5 className="mb-0"><i class="bi bi-list"></i>{viewTitles[activeView] || "Petals Tech"}</h5>
 
           {/* Right side controls */}
           <div className="d-flex align-items-center ms-auto gap-3">
-
             {/* Items Dropdown */}
             <div className="dropdown">
               <button
@@ -62,7 +76,9 @@ const Header = ({ activeView }) => {
               <ul className="dropdown-menu dropdown-menu-end">
                 {items.map((item, index) => (
                   <li key={index}>
-                    <a className="dropdown-item" href="#">{item}</a>
+                    <a className="dropdown-item" href="#">
+                      {item}
+                    </a>
                   </li>
                 ))}
               </ul>
@@ -80,17 +96,24 @@ const Header = ({ activeView }) => {
                   <span className="visually-hidden">New alerts</span>
                 </span>
               </button>
-              <ul className="dropdown-menu dropdown-menu-end p-2" style={{ width: "300px" }}>
+              <ul
+                className="dropdown-menu dropdown-menu-end p-2"
+                style={{ width: "300px" }}
+              >
                 <li className="fw-bold text-center mb-2">Notifications</li>
                 {notifications.map((note, idx) => (
                   <li key={idx} className="dropdown-item border-bottom small">
                     <div>{note.text}</div>
                     <div className="text-muted">{note.status}</div>
-                    <div className="text-muted text-end"><small>{note.time}</small></div>
+                    <div className="text-muted text-end">
+                      <small>{note.time}</small>
+                    </div>
                   </li>
                 ))}
                 <li className="text-center mt-2">
-                  <a href="#" className="text-decoration-none small">View all notifications</a>
+                  <a href="#" className="text-decoration-none small">
+                    View all notifications
+                  </a>
                 </li>
               </ul>
             </div>
@@ -112,12 +135,21 @@ const Header = ({ activeView }) => {
                 />
               </a>
               <ul className="dropdown-menu text-small dropdown-menu-end">
-                <li><a className="dropdown-item" href="#">Profile</a></li>
-                <li><hr className="dropdown-divider" /></li>
-                <li><a className="dropdown-item" href="#">Sign out</a></li>
+                <li>
+  <Link className="dropdown-item" to="/profile">
+    Profile
+  </Link>
+</li>
+                <li>
+                  <hr className="dropdown-divider" />
+                </li>
+                 <li>
+      <Link className="dropdown-item" to="/login">
+        Sign out
+      </Link>
+    </li>
               </ul>
             </div>
-
           </div>
         </div>
       </div>

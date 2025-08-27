@@ -1,6 +1,6 @@
 
 const Report = () => {
-    return "welcome in report"
+    return 
 }
 
 export default Report;
